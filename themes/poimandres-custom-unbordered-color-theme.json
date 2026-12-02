@@ -128,7 +128,7 @@
     "editorInfo.foreground": "#ADD7FF",
     "editorLightBulb.foreground": "#fffac2",
     "editorLightBulbAutoFix.foreground": "#ADD7FF",
-    "editorLineNumber.activeForeground": "#cbd7e4",
+    "editorLineNumber.activeForeground": "#e4f0fb",
     "editorLineNumber.foreground": "#565d78",
     "editorLink.activeForeground": "#ADD7FF",
     "editorMarkerNavigation.background": "#2d2d30",
@@ -201,7 +201,7 @@
     "inputValidation.warningBackground": "#506477",
     "inputValidation.warningBorder": "#fffac2",
     "list.activeSelectionBackground": "#292e40",
-    "list.activeSelectionForeground": "#cbd7e4",
+    "list.activeSelectionForeground": "#e4f0fb",
     "list.deemphasizedForeground": "#767c9d",
     "list.dropBackground": "#506477",
     "list.errorForeground": "#d0679d",
@@ -398,7 +398,7 @@
     "tab.activeBackground": "#222634",
     "tab.activeBorder": "#00000000",
     "tab.activeBorderTop": "#00000000",
-    "tab.activeForeground": "#cbd7e4",
+    "tab.activeForeground": "#e4f0fb",
     "tab.activeModifiedBorder": "#ADD7FF",
     "tab.border": "#00000000",
     "tab.inactiveBackground": "#1b1e28",
@@ -501,7 +501,7 @@
         "support.type.object"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -511,7 +511,7 @@
         "support.variable.property"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -531,7 +531,7 @@
         "meta.object-literal.key-meta.object.member"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -586,7 +586,7 @@
         "meta.definition.variable variable.other.readwrite"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -594,7 +594,7 @@
         "constant.other.color"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -687,7 +687,7 @@
         "meta.objectliteral"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -713,7 +713,7 @@
       "name": "Function Call",
       "scope": "variable.function, source meta.function-call entity.name.function, source meta.function-call entity.name.function, source meta.method-call entity.name.function, meta.class meta.group.braces.curly meta.function-call variable.function, meta.class meta.field.declaration meta.function-call entity.name.function, variable.function.constructor, meta.block meta.var.expr meta.function-call entity.name.function, support.function.console, meta.function-call support.function, meta.property.class variable.other.class, punctuation.definition.entity.css",
       "settings": {
-        "foreground": "#cbd7e4d0"
+        "foreground": "#e4f0fbd0"
       }
     },
     {
@@ -838,7 +838,7 @@
         "variable.other.class.js"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -978,7 +978,7 @@
         "source.json meta.structure.dictionary.json support.type.property-name.json"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -1010,7 +1010,7 @@
         "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -1042,7 +1042,7 @@
         "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -1051,7 +1051,7 @@
         "punctuation.definition.list_item.markdown"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -1077,7 +1077,7 @@
         "markup.heading.markdown punctuation.definition.heading.markdown"
       ],
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -1250,7 +1250,7 @@
     {
       "scope": "token.debug-token",
       "settings": {
-        "foreground": "#cbd7e4"
+        "foreground": "#e4f0fb"
       }
     },
     {
@@ -1260,14 +1260,14 @@
         "markup.heading.setext.2.markdown"
       ],
       "settings": {
-        "foreground": "#cbd7e4",
+        "foreground": "#e4f0fb",
         "fontStyle": "bold"
       }
     },
     {
       "scope": "meta.paragraph.markdown",
       "settings": {
-        "foreground": "#cbd7e4d0"
+        "foreground": "#e4f0fbd0"
       }
     },
     {

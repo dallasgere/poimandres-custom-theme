@@ -1,6 +1,6 @@
 # Poimandres Custom
 
-Minimal VS Code theme combining the exact syntax from [drcmda/poimandres-theme](https://github.com/drcmda/poimandres-theme) with toned-down whites, clean sidebar readability, harmonized Poimandres git colors, and a `#ffffff` cursor.
+Minimal VS Code theme combining the exact syntax from [drcmda/poimandres-theme](https://github.com/drcmda/poimandres-theme) with clean sidebar readability, high-readability Storm variants, harmonized Poimandres git colors, and a `#ffffff` cursor.
 
 ## Variants
 
