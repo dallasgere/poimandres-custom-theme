@@ -1,0 +1,42 @@
+{
+  "name": "poimandres-custom-theme",
+  "displayName": "Poimandres Custom",
+  "description": "Official Poimandres VS Code syntax and editor colors with toned-down whites, muted sidebar, harmonized git colors, and a white cursor.",
+  "version": "1.0.0",
+  "publisher": "dallasgere",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dallasgere/poimandres-custom-theme.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Poimandres Custom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/poimandres-custom-color-theme.json"
+      },
+      {
+        "label": "Poimandres Custom Unbordered",
+        "uiTheme": "vs-dark",
+        "path": "./themes/poimandres-custom-unbordered-color-theme.json"
+      },
+      {
+        "label": "Poimandres Custom Storm",
+        "uiTheme": "vs-dark",
+        "path": "./themes/poimandres-custom-storm-color-theme.json"
+      },
+      {
+        "label": "Poimandres Custom Storm Unbordered",
+        "uiTheme": "vs-dark",
+        "path": "./themes/poimandres-custom-storm-unbordered-color-theme.json"
+      }
+    ]
+  }
+}
