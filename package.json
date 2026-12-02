@@ -2,7 +2,7 @@
   "name": "poimandres-custom-theme",
   "displayName": "Poimandres Custom",
   "description": "Official Poimandres VS Code syntax and editor colors with muted sidebar, high-readability Storm variants, harmonized git colors, and a white cursor.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "dallasgere",
   "license": "MIT",
   "engines": {
