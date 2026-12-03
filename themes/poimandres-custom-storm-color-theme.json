@@ -70,11 +70,13 @@
     "debugView.stateLabelForeground": "#a6accd",
     "debugView.valueChangedHighlight": "#89ddff",
     "descriptionForeground": "#a6accdb3",
-    "diffEditor.diagonalFill": "#a6accd33",
-    "diffEditor.insertedLineBackground": "#5de4c718",
-    "diffEditor.insertedTextBackground": "#5de4c722",
-    "diffEditor.removedLineBackground": "#d0679d18",
-    "diffEditor.removedTextBackground": "#d0679d22",
+    "diffEditor.diagonalFill": "#a6accd1c",
+    "diffEditor.insertedLineBackground": "#5de4c70e",
+    "diffEditor.insertedTextBackground": "#5de4c71c",
+    "diffEditor.removedLineBackground": "#d0679d10",
+    "diffEditor.removedTextBackground": "#d0679d1e",
+    "diffEditorOverview.insertedForeground": "#5de4c7b3",
+    "diffEditorOverview.removedForeground": "#d0679db3",
     "dropdown.background": "#1b1e28",
     "dropdown.border": "#ffffff10",
     "dropdown.foreground": "#e4f0fb",
@@ -176,7 +178,7 @@
     "extensionButton.prominentForeground": "#ffffff",
     "extensionButton.prominentHoverBackground": "#50647750",
     "extensionIcon.starForeground": "#fffac2",
-    "focusBorder": "#5de4c766",
+    "focusBorder": "#00000000",
     "foreground": "#a6accd",
     "gitDecoration.addedResourceForeground": "#5de4c7",
     "gitDecoration.conflictingResourceForeground": "#e08e79",
@@ -451,6 +453,30 @@
     "welcomePage.tileBackground": "#1b1e28",
     "welcomePage.tileHoverBackground": "#303340",
     "widget.shadow": "#00000030"
+  },
+  "semanticTokenColors": {
+    "variable:python": "#e4f0fb",
+    "property:python": "#e4f0fb",
+    "parameter:python": "#e4f0fb",
+    "class:python": "#9ca4c7",
+    "type:python": "#9ca4c7",
+    "typeParameter:python": "#9ca4c7",
+    "function:python": "#ADD7FF",
+    "method:python": "#ADD7FF",
+    "magicFunction:python": "#ADD7FF",
+    "decorator:python": "#ADD7FF",
+    "variable.readonly:python": "#ADD7FF",
+    "selfParameter:python": {
+      "foreground": "#5DE4c7",
+      "fontStyle": ""
+    },
+    "clsParameter:python": {
+      "foreground": "#5DE4c7",
+      "fontStyle": ""
+    },
+    "builtinConstant:python": "#5DE4c7",
+    "module:python": "#e4f0fb",
+    "class.declaration:python": "#ADD7FF"
   },
   "tokenColors": [
     {
@@ -1368,6 +1394,66 @@
       ],
       "settings": {
         "foreground": "#b0b7d8"
+      }
+    },
+    {
+      "name": "Python Variables & Attributes",
+      "scope": [
+        "source.python",
+        "meta.attribute.python",
+        "meta.indexed-name.python",
+        "constant.character.format.placeholder.other.python"
+      ],
+      "settings": {
+        "foreground": "#e4f0fb"
+      }
+    },
+    {
+      "name": "Python Functions, Calls, Builtins & Constants",
+      "scope": [
+        "meta.function-call.generic.python",
+        "meta.function-call.python support.function.builtin.python",
+        "support.function.builtin.python",
+        "support.function.magic.python",
+        "support.variable.magic.python",
+        "entity.name.type.class.python",
+        "constant.other.caps.python",
+        "punctuation.definition.decorator.python"
+      ],
+      "settings": {
+        "foreground": "#ADD7FF"
+      }
+    },
+    {
+      "name": "Python Self, Cls & Async",
+      "scope": [
+        "variable.language.special.self.python",
+        "variable.language.special.cls.python",
+        "variable.parameter.function.language.special.self.python",
+        "variable.parameter.function.language.special.cls.python",
+        "storage.type.function.async.python"
+      ],
+      "settings": {
+        "foreground": "#5DE4c7",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Python Built-in Exceptions",
+      "scope": [
+        "support.type.exception.python"
+      ],
+      "settings": {
+        "foreground": "#e075ac"
+      }
+    },
+    {
+      "name": "Python Keyword Arguments",
+      "scope": [
+        "variable.parameter.function-call.python"
+      ],
+      "settings": {
+        "foreground": "#9bc0e3"
       }
     }
   ]
