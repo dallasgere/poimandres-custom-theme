@@ -318,7 +318,7 @@
     "quickInput.foreground": "#a6accd",
     "quickInputList.focusBackground": "#a6accd10",
     "quickInputTitle.background": "#ffffff1b",
-    "sash.hoverBorder": "#00000000",
+    "sash.hoverBorder": "#5de4c7",
     "scrollbar.shadow": "#00000000",
     "scrollbarSlider.activeBackground": "#a6accd30",
     "scrollbarSlider.background": "#a6accd20",
