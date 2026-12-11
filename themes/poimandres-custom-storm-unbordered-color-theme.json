@@ -506,15 +506,13 @@
         "punctuation.definition.comment"
       ],
       "settings": {
-        "foreground": "#7f86a8",
-        "fontStyle": "italic"
+        "foreground": "#7f86a8"
       }
     },
     {
       "scope": "meta.parameters comment.block",
       "settings": {
-        "foreground": "#b0b7d8",
-        "fontStyle": "italic"
+        "foreground": "#b0b7d8"
       }
     },
     {
@@ -675,15 +673,6 @@
       ],
       "settings": {
         "foreground": "#5DE4c7"
-      }
-    },
-    {
-      "scope": [
-        "Keyword",
-        "Storage"
-      ],
-      "settings": {
-        "fontStyle": "italic"
       }
     },
     {
@@ -878,8 +867,7 @@
         "variable.language"
       ],
       "settings": {
-        "foreground": "#ADD7FF",
-        "fontStyle": "italic"
+        "foreground": "#ADD7FF"
       }
     },
     {
@@ -887,8 +875,7 @@
         "entity.name.method.js"
       ],
       "settings": {
-        "foreground": "#9bc0e3",
-        "fontStyle": "italic"
+        "foreground": "#9bc0e3"
       }
     },
     {
@@ -905,8 +892,7 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#9bc0e3",
-        "fontStyle": "italic"
+        "foreground": "#9bc0e3"
       }
     },
     {
@@ -915,8 +901,7 @@
         "text.html.basic entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#68c4b0",
-        "fontStyle": "italic"
+        "foreground": "#68c4b0"
       }
     },
     {
@@ -992,8 +977,7 @@
         "tag.decorator.js punctuation.definition.tag.js"
       ],
       "settings": {
-        "foreground": "#42675A",
-        "fontStyle": "italic"
+        "foreground": "#42675A"
       }
     },
     {
@@ -1001,8 +985,7 @@
         "source.js constant.other.object.key.js string.unquoted.label.js"
       ],
       "settings": {
-        "foreground": "#68c4b0",
-        "fontStyle": "italic"
+        "foreground": "#68c4b0"
       }
     },
     {
@@ -1156,26 +1139,10 @@
     },
     {
       "scope": [
-        "markup.strike"
-      ],
-      "settings": {
-        "fontStyle": "italic"
-      }
-    },
-    {
-      "scope": [
         "markup.quote punctuation.definition.blockquote.markdown"
       ],
       "settings": {
         "foreground": "#5DE4c7"
-      }
-    },
-    {
-      "scope": [
-        "markup.quote"
-      ],
-      "settings": {
-        "fontStyle": "italic"
       }
     },
     {
