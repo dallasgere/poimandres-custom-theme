@@ -414,7 +414,7 @@
     "tab.inactiveModifiedBorder": "#ADD7FF80",
     "tab.lastPinnedBorder": "#00000000",
     "tab.selectedBorderTop": "#00000000",
-    "tab.unfocusedActiveBackground": "#202430",
+    "tab.unfocusedActiveBackground": "#272c3b",
     "tab.unfocusedActiveBorder": "#00000000",
     "tab.unfocusedActiveBorderTop": "#00000000",
     "tab.unfocusedActiveForeground": "#a6accd",
